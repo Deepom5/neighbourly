@@ -12,7 +12,8 @@ Zero runtime dependencies added beyond what the RN template ships with.
 ---
  
 ## Run it
- 
+ <img width="2340" height="1737" alt="readme_showcase" src="https://github.com/user-attachments/assets/95ba7c90-eb00-4d1b-a186-5d97ea95258a" />
+
 ```bash
 npm install
  
